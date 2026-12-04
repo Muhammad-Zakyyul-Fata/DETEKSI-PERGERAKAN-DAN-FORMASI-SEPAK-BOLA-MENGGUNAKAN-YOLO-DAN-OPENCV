@@ -1,0 +1,7 @@
+
+hasil/*.mp4
+dataset/*.mp4
+
+.ipynb_checkpoints/
+hasil/debug/
+dataset/
